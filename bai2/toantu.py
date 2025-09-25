@@ -30,4 +30,5 @@ print("H" in s)
 print("h" in s)
 print("h" not in s)
 # toan tu dac biet : is, is not
+#abc
 
